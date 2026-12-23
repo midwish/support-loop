@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Loop</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Support Loop</h1>
+    <nav>
+      <a href="{{ url_for('inbox') }}" class="{{ 'on' if page == 'inbox' }}">Inbox</a>
+      <a href="{{ url_for('knowledge') }}" class="{{ 'on' if page == 'knowledge' }}">Knowledge base</a>
+    </nav>
+  </header>
+  {% block body %}{% endblock %}
+</body>
+</html>

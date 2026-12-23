@@ -1,0 +1,10 @@
+[
+  {"id": "returns", "title": "Returns", "keywords": "return returns refund send back unopened opened days window", "text": "Unopened items can be returned within 30 days of delivery for a full refund. Opened items cannot be returned. The customer pays $6 for return shipping unless the item was damaged or wrong."},
+  {"id": "damaged", "title": "Damaged or wrong items", "keywords": "damaged broken leaking leaked cracked smashed wrong item incorrect missing photo replacement", "text": "Ask for a photo within 7 days of delivery. We send a replacement at no charge."},
+  {"id": "shipping", "title": "Shipping times and costs", "keywords": "shipping delivery long arrive cost free express standard business days", "text": "Standard shipping takes 3 to 5 business days and costs $5. It is free for orders over $50. Express takes 2 business days and costs $14."},
+  {"id": "tracking", "title": "Where is my order", "keywords": "where order tracking track package status arrived late stuck moved lost", "text": "Share the order status and the last tracking update. If tracking has not moved for 5 days or more, hand the conversation to a teammate, who opens a search with the carrier."},
+  {"id": "changes", "title": "Change or cancel an order", "keywords": "change cancel address update edit wrong address modify", "text": "An order can be changed or cancelled until it ships. A teammate makes the change. After it ships, it has to be returned."},
+  {"id": "ingredients", "title": "Ingredients", "keywords": "ingredients alcohol alcohol-free vegan cruelty natural oil skin", "text": "Sprays contain alcohol. Roll-on oils do not. All products are cruelty-free. Never give medical advice."},
+  {"id": "discounts", "title": "Discount codes", "keywords": "discount code promo coupon stack combine forgot", "text": "One code per order. Codes cannot be added after an order is placed."},
+  {"id": "sizes", "title": "Sizes and prices", "keywords": "size sizes price how much ml bottle travel spray roll-on parfum", "text": "Eau de Parfum 30 ml is $36. Travel Spray 12 ml is $24. Roll-On Perfume Oil 6 ml is $18."}
+]

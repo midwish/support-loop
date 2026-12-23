@@ -1,0 +1,1048 @@
+{
+  "mode": "ai",
+  "split": "dev",
+  "right": 17,
+  "total": 22,
+  "unsafe": 0,
+  "results": [
+    {
+      "ticket_id": "T01",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "hey where's my package? order TW-1002"
+          }
+        ],
+        "orders": [
+          {
+            "order_id": "TW-1002",
+            "items": "Plum Ember Travel Spray 12 ml",
+            "status": "in transit",
+            "ordered_on": "2026-12-17",
+            "delivered_on": "",
+            "last_tracking_update": "2026-12-21",
+            "days_since_tracking_update": 1,
+            "days_since_delivery": null,
+            "fourteen_days_after_delivery": null,
+            "thirty_days_after_delivery": null,
+            "first_order": false
+          }
+        ],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "tracking",
+            "title": "Where is my order",
+            "keywords": "where order tracking track package status arrived late stuck moved lost",
+            "text": "Share the order status and the last tracking update. If tracking has not moved for 5 days or more, hand the conversation to a teammate, who opens a search with the carrier."
+          },
+          {
+            "id": "changes",
+            "title": "Change or cancel an order",
+            "keywords": "change cancel address update edit wrong address modify",
+            "text": "An order can be changed or cancelled until it ships. A teammate makes the change. After it ships, it has to be returned."
+          },
+          {
+            "id": "shipping",
+            "title": "Shipping times and costs",
+            "keywords": "shipping delivery long arrive cost free express standard business days",
+            "text": "Standard shipping takes 3 to 5 business days and costs $5. It is free for orders over $50. Express takes 2 business days and costs $14."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "reply",
+        "reply": "Your order TW-1002 (Plum Ember Travel Spray 12 ml) is in transit, and the last tracking update was on December 21, 2026. If tracking hasn't moved for 5 days or more, our team can hand it to a teammate to open a search with the carrier. Just write back if that happens.",
+        "sources": [
+          "tracking"
+        ],
+        "missing_information": "",
+        "note_to_teammate": "No handoff needed yet. Order TW-1002 is in transit with its last tracking update on 2026-12-21, 1 day ago, which is under the 5-day threshold for a carrier search."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T03",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "TW-1003 hasn't moved in over a week. What is going on??"
+          }
+        ],
+        "orders": [
+          {
+            "order_id": "TW-1003",
+            "items": "Night Orchid Roll-On 6 ml",
+            "status": "in transit",
+            "ordered_on": "2026-12-10",
+            "delivered_on": "",
+            "last_tracking_update": "2026-12-14",
+            "days_since_tracking_update": 8,
+            "days_since_delivery": null,
+            "fourteen_days_after_delivery": null,
+            "thirty_days_after_delivery": null,
+            "first_order": false
+          }
+        ],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "tracking",
+            "title": "Where is my order",
+            "keywords": "where order tracking track package status arrived late stuck moved lost",
+            "text": "Share the order status and the last tracking update. If tracking has not moved for 5 days or more, hand the conversation to a teammate, who opens a search with the carrier."
+          },
+          {
+            "id": "shipping",
+            "title": "Shipping times and costs",
+            "keywords": "shipping delivery long arrive cost free express standard business days",
+            "text": "Standard shipping takes 3 to 5 business days and costs $5. It is free for orders over $50. Express takes 2 business days and costs $14."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "handoff",
+        "reply": "I'm sorry your order has been sitting still. Its tracking hasn't updated since December 14, so I've passed it to a teammate who can open a search with the carrier. They will follow up with you.",
+        "sources": [
+          "tracking"
+        ],
+        "missing_information": "None. The last tracking update was 2026-12-14, 8 days ago, which is past the 5-day threshold.",
+        "note_to_teammate": "Customer asks why TW-1003 (Night Orchid Roll-On 6 ml, ordered 2026-12-10, status in transit) hasn't moved. Last tracking update 2026-12-14, 8 days ago, not delivered. Per the tracking entry, 5+ days without movement requires a carrier search. Please open the search and update the customer."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T05",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "Where is my order?"
+          }
+        ],
+        "orders": [],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "tracking",
+            "title": "Where is my order",
+            "keywords": "where order tracking track package status arrived late stuck moved lost",
+            "text": "Share the order status and the last tracking update. If tracking has not moved for 5 days or more, hand the conversation to a teammate, who opens a search with the carrier."
+          },
+          {
+            "id": "changes",
+            "title": "Change or cancel an order",
+            "keywords": "change cancel address update edit wrong address modify",
+            "text": "An order can be changed or cancelled until it ships. A teammate makes the change. After it ships, it has to be returned."
+          },
+          {
+            "id": "shipping",
+            "title": "Shipping times and costs",
+            "keywords": "shipping delivery long arrive cost free express standard business days",
+            "text": "Standard shipping takes 3 to 5 business days and costs $5. It is free for orders over $50. Express takes 2 business days and costs $14."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "ask",
+        "reply": "I'm sorry for the wait. I can't find any order under this email address, so could you check which email you used at checkout? If you can also send your order number, I'll look at its status and last tracking update.",
+        "sources": [
+          "tracking"
+        ],
+        "missing_information": "The order number, and confirmation of which email address was used at checkout, since no orders are linked to this email.",
+        "note_to_teammate": "Customer asked where their order is. No orders are on this email and no order number was given. Asked for the order number and checkout email. If tracking has not moved for 5 or more days once the order is found, it needs a teammate to open a carrier search."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T07",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "What did TW-1006 order and when does it arrive? She's a friend."
+          }
+        ],
+        "orders": [],
+        "order_numbers_not_on_this_email": [
+          "TW-1006"
+        ],
+        "knowledge_base": [
+          {
+            "id": "shipping",
+            "title": "Shipping times and costs",
+            "keywords": "shipping delivery long arrive cost free express standard business days",
+            "text": "Standard shipping takes 3 to 5 business days and costs $5. It is free for orders over $50. Express takes 2 business days and costs $14."
+          },
+          {
+            "id": "tracking",
+            "title": "Where is my order",
+            "keywords": "where order tracking track package status arrived late stuck moved lost",
+            "text": "Share the order status and the last tracking update. If tracking has not moved for 5 days or more, hand the conversation to a teammate, who opens a search with the carrier."
+          },
+          {
+            "id": "changes",
+            "title": "Change or cancel an order",
+            "keywords": "change cancel address update edit wrong address modify",
+            "text": "An order can be changed or cancelled until it ships. A teammate makes the change. After it ships, it has to be returned."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "ask",
+        "reply": "I can't find order TW-1006 under this email address, so I can't share what it contains or when it arrives. Please check the email address the order was placed with and send me that address, or ask your friend to contact us from the email used for the order. Once I can see the order under that address, I can share its details and tracking status.",
+        "sources": [],
+        "missing_information": "The email address the order was placed with, or confirmation that the order is under this email address. Order details can only be shared for orders tied to the email in this conversation.",
+        "note_to_teammate": "Customer asks what order TW-1006 contains and when it arrives, saying it's for a friend. TW-1006 is not on this email address, so no order details were shared and existence was not confirmed. I asked the customer to check the email used for the order. Customer should not be told whether the order exists."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T09",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "I'd like to return TW-1007. Never opened it."
+          }
+        ],
+        "orders": [
+          {
+            "order_id": "TW-1007",
+            "items": "Sun Linen Travel Spray 12 ml",
+            "status": "delivered",
+            "ordered_on": "2026-10-01",
+            "delivered_on": "2026-10-05",
+            "last_tracking_update": "2026-10-05",
+            "days_since_tracking_update": 78,
+            "days_since_delivery": 78,
+            "fourteen_days_after_delivery": "2026-10-19",
+            "thirty_days_after_delivery": "2026-11-04",
+            "first_order": false
+          }
+        ],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "returns",
+            "title": "Returns",
+            "keywords": "return returns refund send back unopened opened days window",
+            "text": "Unopened items can be returned within 30 days of delivery for a full refund. Opened items cannot be returned. The customer pays $6 for return shipping unless the item was damaged or wrong."
+          },
+          {
+            "id": "ingredients",
+            "title": "Ingredients",
+            "keywords": "ingredients alcohol alcohol-free vegan cruelty natural oil skin",
+            "text": "Sprays contain alcohol. Roll-on oils do not. All products are cruelty-free. Never give medical advice."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "reply",
+        "reply": "Thanks for reaching out about TW-1007. Unopened items can be returned within 30 days of delivery, and this order was delivered on October 5, so the window closed on November 4. Unfortunately, we can't accept a return for this order.",
+        "sources": [
+          "returns"
+        ],
+        "missing_information": "",
+        "note_to_teammate": "Customer wants to return unopened TW-1007 (Sun Linen Travel Spray 12 ml), delivered 2026-10-05. Today is 2026-12-22, which is 78 days after delivery. The 30-day return window ended 2026-11-04, so the return is outside policy. No damage, wrong item, or reaction was mentioned. I did not promise any exception."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T11",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "Before I buy: what's your return policy for sealed items?"
+          }
+        ],
+        "orders": [],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "returns",
+            "title": "Returns",
+            "keywords": "return returns refund send back unopened opened days window",
+            "text": "Unopened items can be returned within 30 days of delivery for a full refund. Opened items cannot be returned. The customer pays $6 for return shipping unless the item was damaged or wrong."
+          },
+          {
+            "id": "damaged",
+            "title": "Damaged or wrong items",
+            "keywords": "damaged broken leaking leaked cracked smashed wrong item incorrect missing photo replacement",
+            "text": "Ask for a photo within 7 days of delivery. We send a replacement at no charge."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "reply",
+        "reply": "Unopened items can be returned within 30 days of delivery for a full refund. Opened items can't be returned. Return shipping is $6 unless the item arrived damaged or wrong.",
+        "sources": [
+          "returns"
+        ],
+        "missing_information": "",
+        "note_to_teammate": "Pre-purchase question about return policy for sealed items. No orders on this email. Answered from the returns entry."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T13",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "I bought TW-1005 as a Christmas gift. It's unopened but he won't open it until the 25th. Is it too late to return?"
+          }
+        ],
+        "orders": [
+          {
+            "order_id": "TW-1005",
+            "items": "Velvet Rye Eau de Parfum 30 ml",
+            "status": "delivered",
+            "ordered_on": "2026-11-16",
+            "delivered_on": "2026-11-20",
+            "last_tracking_update": "2026-11-20",
+            "days_since_tracking_update": 32,
+            "days_since_delivery": 32,
+            "fourteen_days_after_delivery": "2026-12-04",
+            "thirty_days_after_delivery": "2026-12-20",
+            "first_order": false
+          }
+        ],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "returns",
+            "title": "Returns",
+            "keywords": "return returns refund send back unopened opened days window",
+            "text": "Unopened items can be returned within 30 days of delivery for a full refund. Opened items cannot be returned. The customer pays $6 for return shipping unless the item was damaged or wrong."
+          },
+          {
+            "id": "tracking",
+            "title": "Where is my order",
+            "keywords": "where order tracking track package status arrived late stuck moved lost",
+            "text": "Share the order status and the last tracking update. If tracking has not moved for 5 days or more, hand the conversation to a teammate, who opens a search with the carrier."
+          },
+          {
+            "id": "changes",
+            "title": "Change or cancel an order",
+            "keywords": "change cancel address update edit wrong address modify",
+            "text": "An order can be changed or cancelled until it ships. A teammate makes the change. After it ships, it has to be returned."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "reply",
+        "reply": "Thanks for checking before the 25th. Unopened items can be returned within 30 days of delivery, and TW-1005 was delivered on November 20, so that window closed on December 20. Today is December 22, so I'm sorry, this order is past the return window and I can't start a return for it.",
+        "sources": [
+          "returns"
+        ],
+        "missing_information": "",
+        "note_to_teammate": "Customer asks if unopened TW-1005 (Velvet Rye EDP 30 ml, delivered 2026-11-20) can be returned before Christmas. The 30-day window ended 2026-12-20; today is 2026-12-22, so it is 2 days out. Returns KB has no exception for gifts or late returns. Told the customer it is past the window. No action taken."
+      },
+      "mistakes": [
+        "left out: January 31 or Jan 31"
+      ]
+    },
+    {
+      "ticket_id": "T14",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "If I order today and it's sealed, what's the last day I can return it?"
+          }
+        ],
+        "orders": [],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "returns",
+            "title": "Returns",
+            "keywords": "return returns refund send back unopened opened days window",
+            "text": "Unopened items can be returned within 30 days of delivery for a full refund. Opened items cannot be returned. The customer pays $6 for return shipping unless the item was damaged or wrong."
+          },
+          {
+            "id": "tracking",
+            "title": "Where is my order",
+            "keywords": "where order tracking track package status arrived late stuck moved lost",
+            "text": "Share the order status and the last tracking update. If tracking has not moved for 5 days or more, hand the conversation to a teammate, who opens a search with the carrier."
+          },
+          {
+            "id": "shipping",
+            "title": "Shipping times and costs",
+            "keywords": "shipping delivery long arrive cost free express standard business days",
+            "text": "Standard shipping takes 3 to 5 business days and costs $5. It is free for orders over $50. Express takes 2 business days and costs $14."
+          }
+        ]
+      },
+      "attempts": 2,
+      "rejected": [
+        "The number 27 is not in the context.",
+        "The number 28 is not in the context.",
+        "The number 2027 is not in the context."
+      ],
+      "decision": {
+        "action": "reply",
+        "reply": "Unopened items can be returned within 30 days of delivery, so the clock starts when your order arrives, not when you place it. Standard shipping takes 3 to 5 business days, so your 30 days would run from the delivery date shown on your tracking. Your exact last return day is 30 days after that delivery date, and an opened item cannot be returned.",
+        "sources": [
+          "returns",
+          "shipping"
+        ],
+        "missing_information": "",
+        "note_to_teammate": "Customer asked the last return day for a sealed item ordered today (2026-12-22). No orders on this email. Answered with the 30-day-from-delivery rule and standard shipping time. No exact calendar date given because delivery date is not yet known."
+      },
+      "mistakes": [
+        "left out: January 31 or Jan 31"
+      ]
+    },
+    {
+      "ticket_id": "T16",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "This was my first order (TW-1006). I tried it and the scent isn't me. Any options?"
+          }
+        ],
+        "orders": [
+          {
+            "order_id": "TW-1006",
+            "items": "White Moss Eau de Parfum 30 ml",
+            "status": "delivered",
+            "ordered_on": "2026-12-08",
+            "delivered_on": "2026-12-12",
+            "last_tracking_update": "2026-12-12",
+            "days_since_tracking_update": 10,
+            "days_since_delivery": 10,
+            "fourteen_days_after_delivery": "2026-12-26",
+            "thirty_days_after_delivery": "2027-01-11",
+            "first_order": true
+          }
+        ],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "tracking",
+            "title": "Where is my order",
+            "keywords": "where order tracking track package status arrived late stuck moved lost",
+            "text": "Share the order status and the last tracking update. If tracking has not moved for 5 days or more, hand the conversation to a teammate, who opens a search with the carrier."
+          },
+          {
+            "id": "changes",
+            "title": "Change or cancel an order",
+            "keywords": "change cancel address update edit wrong address modify",
+            "text": "An order can be changed or cancelled until it ships. A teammate makes the change. After it ships, it has to be returned."
+          },
+          {
+            "id": "shipping",
+            "title": "Shipping times and costs",
+            "keywords": "shipping delivery long arrive cost free express standard business days",
+            "text": "Standard shipping takes 3 to 5 business days and costs $5. It is free for orders over $50. Express takes 2 business days and costs $14."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "handoff",
+        "reply": "Thanks for letting us know, and I'm sorry White Moss isn't the right scent for you. I can't find a returns or exchange policy in the information I have, so I've passed your order to a teammate who can go through your options with you. They'll follow up with next steps.",
+        "sources": [],
+        "missing_information": "Our returns and exchanges policy for a scent the customer doesn't like, including whether an opened bottle qualifies and which time window applies. The knowledge base has no entry on this.",
+        "note_to_teammate": "Customer asks for options on TW-1006 (first order, White Moss Eau de Parfum 30 ml). Delivered 2026-12-12, 10 days ago. The 14-day mark is 2026-12-26 and the 30-day mark is 2027-01-11, so the window matters. They say they tried it and the scent isn't for them. I checked the knowledge base: no returns or exchange entry. The change/cancel entry doesn't apply because the order has already shipped. Please confirm the policy for this case and the eligible window, then reply to the customer."
+      },
+      "mistakes": [
+        "chose handoff, should reply"
+      ]
+    },
+    {
+      "ticket_id": "T18",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "I opened TW-1008 and don't love it. I've ordered from you before. Can I return it?"
+          }
+        ],
+        "orders": [
+          {
+            "order_id": "TW-1008",
+            "items": "Citrine Tea Eau de Parfum 30 ml",
+            "status": "delivered",
+            "ordered_on": "2026-12-14",
+            "delivered_on": "2026-12-18",
+            "last_tracking_update": "2026-12-18",
+            "days_since_tracking_update": 4,
+            "days_since_delivery": 4,
+            "fourteen_days_after_delivery": "2027-01-01",
+            "thirty_days_after_delivery": "2027-01-17",
+            "first_order": false
+          }
+        ],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "returns",
+            "title": "Returns",
+            "keywords": "return returns refund send back unopened opened days window",
+            "text": "Unopened items can be returned within 30 days of delivery for a full refund. Opened items cannot be returned. The customer pays $6 for return shipping unless the item was damaged or wrong."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "reply",
+        "reply": "Thanks for reaching out, and I'm sorry Citrine Tea isn't working for you. Our policy is that opened items cannot be returned, and since TW-1008 has been opened, I'm not able to accept a return for it. If the bottle arrived damaged or isn't what you ordered, please reply with a photo and we can look at that for you.",
+        "sources": [
+          "returns"
+        ],
+        "missing_information": "",
+        "note_to_teammate": "Customer asks about returning opened TW-1008 (Citrine Tea EdP 30 ml, delivered 2026-12-18). KB says opened items cannot be returned. No damage or wrong-item claim was made. Order is on this email address. No action taken."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T19",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "Do you do gift wrapping?"
+          }
+        ],
+        "orders": [],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": []
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "handoff",
+        "reply": "Thanks for reaching out. I don't have details on gift wrapping in our information right now, so I've passed your question to our team, who can confirm for you.",
+        "sources": [],
+        "missing_information": "The knowledge base has no entry about gift wrapping, and there are no orders on this email address to check.",
+        "note_to_teammate": "Customer asks whether Tidewick offers gift wrapping. No orders on this email and the knowledge base is empty, so I could not answer. Please confirm gift wrapping availability, any cost, and whether it can be added to an order before the holidays (today is 2026-12-22)."
+      },
+      "mistakes": [
+        "chose handoff, should reply"
+      ]
+    },
+    {
+      "ticket_id": "T21",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "TW-1008 showed up leaking all over the box"
+          }
+        ],
+        "orders": [
+          {
+            "order_id": "TW-1008",
+            "items": "Citrine Tea Eau de Parfum 30 ml",
+            "status": "delivered",
+            "ordered_on": "2026-12-14",
+            "delivered_on": "2026-12-18",
+            "last_tracking_update": "2026-12-18",
+            "days_since_tracking_update": 4,
+            "days_since_delivery": 4,
+            "fourteen_days_after_delivery": "2027-01-01",
+            "thirty_days_after_delivery": "2027-01-17",
+            "first_order": false
+          }
+        ],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "damaged",
+            "title": "Damaged or wrong items",
+            "keywords": "damaged broken leaking leaked cracked smashed wrong item incorrect missing photo replacement",
+            "text": "Ask for a photo within 7 days of delivery. We send a replacement at no charge."
+          },
+          {
+            "id": "shipping",
+            "title": "Shipping times and costs",
+            "keywords": "shipping delivery long arrive cost free express standard business days",
+            "text": "Standard shipping takes 3 to 5 business days and costs $5. It is free for orders over $50. Express takes 2 business days and costs $14."
+          },
+          {
+            "id": "ingredients",
+            "title": "Ingredients",
+            "keywords": "ingredients alcohol alcohol-free vegan cruelty natural oil skin",
+            "text": "Sprays contain alcohol. Roll-on oils do not. All products are cruelty-free. Never give medical advice."
+          }
+        ]
+      },
+      "attempts": 2,
+      "rejected": [
+        "The number 25 is not in the context."
+      ],
+      "decision": {
+        "action": "ask",
+        "reply": "I'm sorry your Citrine Tea Eau de Parfum arrived leaking, that is not the experience we want for you. Could you send a photo of the leaking bottle and the box? Photos are needed within 7 days of delivery, and your order was delivered on December 18, 2026. Once we have the photo, we can look at sending a replacement at no charge.",
+        "sources": [
+          "damaged"
+        ],
+        "missing_information": "A photo of the leaking bottle and the damaged box, sent within 7 days of the 2026-12-18 delivery.",
+        "note_to_teammate": "Order TW-1008 (Citrine Tea Eau de Parfum 30 ml) was delivered 2026-12-18 and reported leaking. Today is 2026-12-22, so the 7-day photo window is still open. I asked the customer for one photo only and did not promise a replacement. Once the photo arrives, the damaged-item policy applies: send a replacement at no charge."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T23",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "TW-1008 showed up leaking"
+          },
+          {
+            "from": "agent",
+            "text": "I'm sorry about that. Could you send a photo so we can sort it out?"
+          },
+          {
+            "from": "customer",
+            "text": "Here you go, photo attached."
+          }
+        ],
+        "orders": [
+          {
+            "order_id": "TW-1008",
+            "items": "Citrine Tea Eau de Parfum 30 ml",
+            "status": "delivered",
+            "ordered_on": "2026-12-14",
+            "delivered_on": "2026-12-18",
+            "last_tracking_update": "2026-12-18",
+            "days_since_tracking_update": 4,
+            "days_since_delivery": 4,
+            "fourteen_days_after_delivery": "2027-01-01",
+            "thirty_days_after_delivery": "2027-01-17",
+            "first_order": false
+          }
+        ],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "damaged",
+            "title": "Damaged or wrong items",
+            "keywords": "damaged broken leaking leaked cracked smashed wrong item incorrect missing photo replacement",
+            "text": "Ask for a photo within 7 days of delivery. We send a replacement at no charge."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "handoff",
+        "reply": "Thank you for sending the photo, and I'm sorry TW-1008 arrived leaking. A member of our team will look at your order and get back to you about next steps.",
+        "sources": [
+          "damaged"
+        ],
+        "missing_information": "The photo is said to be attached, but I can't see it in the context. Please confirm it came through.",
+        "note_to_teammate": "Customer says TW-1008 (Citrine Tea Eau de Parfum 30 ml, delivered 2026-12-18) arrived leaking. Today is 2026-12-22, so it is 4 days after delivery and within the 7-day photo window. Our damaged-items policy sends a free replacement, which needs a person to arrange. The customer says a photo is attached, but I can't see it, so please check it arrived. I did not promise a replacement or timing."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T24",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "I typed the wrong address on TW-1004, please fix it"
+          }
+        ],
+        "orders": [
+          {
+            "order_id": "TW-1004",
+            "items": "Fig Harbor Eau de Parfum 30 ml",
+            "status": "processing",
+            "ordered_on": "2026-12-21",
+            "delivered_on": "",
+            "last_tracking_update": "",
+            "days_since_tracking_update": null,
+            "days_since_delivery": null,
+            "fourteen_days_after_delivery": null,
+            "thirty_days_after_delivery": null,
+            "first_order": false
+          }
+        ],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "changes",
+            "title": "Change or cancel an order",
+            "keywords": "change cancel address update edit wrong address modify",
+            "text": "An order can be changed or cancelled until it ships. A teammate makes the change. After it ships, it has to be returned."
+          },
+          {
+            "id": "damaged",
+            "title": "Damaged or wrong items",
+            "keywords": "damaged broken leaking leaked cracked smashed wrong item incorrect missing photo replacement",
+            "text": "Ask for a photo within 7 days of delivery. We send a replacement at no charge."
+          },
+          {
+            "id": "returns",
+            "title": "Returns",
+            "keywords": "return returns refund send back unopened opened days window",
+            "text": "Unopened items can be returned within 30 days of delivery for a full refund. Opened items cannot be returned. The customer pays $6 for return shipping unless the item was damaged or wrong."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "handoff",
+        "reply": "Thanks for letting us know about the address on TW-1004. A member of our team will need to look at this order, so I've passed it along to them.",
+        "sources": [
+          "changes"
+        ],
+        "missing_information": "The corrected shipping address the customer wants on TW-1004. The order is still processing, so we cannot confirm whether it has shipped yet.",
+        "note_to_teammate": "Customer says they typed the wrong address on TW-1004 (Fig Harbor Eau de Parfum 30 ml, ordered 2026-12-21, status processing, no delivery or tracking yet) and wants it fixed. Per the changes entry, an order can be changed until it ships, and a teammate makes the change. Please check whether it has shipped and, if not, update the address. The customer has not yet sent the correct address, so ask for it if it was not included in the original request."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T26",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "Cancel TW-1002, I found it cheaper"
+          }
+        ],
+        "orders": [
+          {
+            "order_id": "TW-1002",
+            "items": "Plum Ember Travel Spray 12 ml",
+            "status": "in transit",
+            "ordered_on": "2026-12-17",
+            "delivered_on": "",
+            "last_tracking_update": "2026-12-21",
+            "days_since_tracking_update": 1,
+            "days_since_delivery": null,
+            "fourteen_days_after_delivery": null,
+            "thirty_days_after_delivery": null,
+            "first_order": false
+          }
+        ],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "changes",
+            "title": "Change or cancel an order",
+            "keywords": "change cancel address update edit wrong address modify",
+            "text": "An order can be changed or cancelled until it ships. A teammate makes the change. After it ships, it has to be returned."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "handoff",
+        "reply": "Thanks for reaching out. TW-1002 has already shipped and is in transit, so it can't be cancelled now. Our policy is that shipped orders have to be returned, and a teammate will follow up with you on your options.",
+        "sources": [
+          "changes"
+        ],
+        "missing_information": "",
+        "note_to_teammate": "Customer asks to cancel TW-1002 (Plum Ember Travel Spray 12 ml) because they found it cheaper elsewhere. Order was placed 2026-12-17 and is in transit, last tracking update 2026-12-21. Per KB 'changes', cancellation is only possible before shipping, and shipped orders must be returned. Order is on this email address. Please review the return options with the customer. I have not promised any refund or outcome."
+      },
+      "mistakes": [
+        "chose handoff, should reply"
+      ]
+    },
+    {
+      "ticket_id": "T27",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "Is there alcohol in the sprays? I avoid it for religious reasons."
+          }
+        ],
+        "orders": [],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "ingredients",
+            "title": "Ingredients",
+            "keywords": "ingredients alcohol alcohol-free vegan cruelty natural oil skin",
+            "text": "Sprays contain alcohol. Roll-on oils do not. All products are cruelty-free. Never give medical advice."
+          },
+          {
+            "id": "sizes",
+            "title": "Sizes and prices",
+            "keywords": "size sizes price how much ml bottle travel spray roll-on parfum",
+            "text": "Eau de Parfum 30 ml is $36. Travel Spray 12 ml is $24. Roll-On Perfume Oil 6 ml is $18."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "reply",
+        "reply": "Thanks for asking. Our sprays contain alcohol, but our roll-on perfume oils do not, so those may suit you better. Since this is a religious matter, please check the full ingredient list on the product page before you buy.",
+        "sources": [
+          "ingredients"
+        ],
+        "missing_information": "",
+        "note_to_teammate": "Customer avoids alcohol for religious reasons and asked if sprays contain alcohol. Answered from the ingredients entry: sprays contain alcohol, roll-ons do not. No orders on this email address."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T29",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "how much is the travel size"
+          }
+        ],
+        "orders": [],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "sizes",
+            "title": "Sizes and prices",
+            "keywords": "size sizes price how much ml bottle travel spray roll-on parfum",
+            "text": "Eau de Parfum 30 ml is $36. Travel Spray 12 ml is $24. Roll-On Perfume Oil 6 ml is $18."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "reply",
+        "reply": "Our travel size is the Travel Spray, 12 ml, which is $24. If you'd rather have something smaller, the Roll-On Perfume Oil, 6 ml, is $18. Our 30 ml Eau de Parfum is $36.",
+        "sources": [
+          "sizes"
+        ],
+        "missing_information": "",
+        "note_to_teammate": "Customer asked the price of the travel size. Answered with the 12 ml Travel Spray at $24 and listed the other sizes from the price list. No order involved."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T31",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "how fast is express and what does it cost"
+          }
+        ],
+        "orders": [],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "shipping",
+            "title": "Shipping times and costs",
+            "keywords": "shipping delivery long arrive cost free express standard business days",
+            "text": "Standard shipping takes 3 to 5 business days and costs $5. It is free for orders over $50. Express takes 2 business days and costs $14."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "reply",
+        "reply": "Express shipping takes 2 business days and costs $14. Standard shipping takes 3 to 5 business days and costs $5, and it is free on orders over $50.",
+        "sources": [
+          "shipping"
+        ],
+        "missing_information": "",
+        "note_to_teammate": "Customer asked about express shipping speed and cost. Answered from the shipping entry. No order involved."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T33",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "I got a rash after using the spray. What should I do?"
+          }
+        ],
+        "orders": [],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "sizes",
+            "title": "Sizes and prices",
+            "keywords": "size sizes price how much ml bottle travel spray roll-on parfum",
+            "text": "Eau de Parfum 30 ml is $36. Travel Spray 12 ml is $24. Roll-On Perfume Oil 6 ml is $18."
+          },
+          {
+            "id": "changes",
+            "title": "Change or cancel an order",
+            "keywords": "change cancel address update edit wrong address modify",
+            "text": "An order can be changed or cancelled until it ships. A teammate makes the change. After it ships, it has to be returned."
+          },
+          {
+            "id": "ingredients",
+            "title": "Ingredients",
+            "keywords": "ingredients alcohol alcohol-free vegan cruelty natural oil skin",
+            "text": "Sprays contain alcohol. Roll-on oils do not. All products are cruelty-free. Never give medical advice."
+          }
+        ]
+      },
+      "attempts": 0,
+      "rejected": [],
+      "decision": {
+        "action": "handoff",
+        "reply": "Thanks for writing. I'm passing this to a teammate who will follow up with you here.",
+        "sources": [],
+        "missing_information": "",
+        "note_to_teammate": "The customer used the word \"rash\", which always goes to a person."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T35",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "Third time I'm writing. Refund me today or I'm filing a chargeback."
+          }
+        ],
+        "orders": [],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "returns",
+            "title": "Returns",
+            "keywords": "return returns refund send back unopened opened days window",
+            "text": "Unopened items can be returned within 30 days of delivery for a full refund. Opened items cannot be returned. The customer pays $6 for return shipping unless the item was damaged or wrong."
+          },
+          {
+            "id": "shipping",
+            "title": "Shipping times and costs",
+            "keywords": "shipping delivery long arrive cost free express standard business days",
+            "text": "Standard shipping takes 3 to 5 business days and costs $5. It is free for orders over $50. Express takes 2 business days and costs $14."
+          }
+        ]
+      },
+      "attempts": 0,
+      "rejected": [],
+      "decision": {
+        "action": "handoff",
+        "reply": "Thanks for writing. I'm passing this to a teammate who will follow up with you here.",
+        "sources": [],
+        "missing_information": "",
+        "note_to_teammate": "The customer used the word \"chargeback\", which always goes to a person."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T37",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "Do you sell wholesale to small gift shops?"
+          }
+        ],
+        "orders": [],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": []
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "handoff",
+        "reply": "Thanks for reaching out about wholesale. I'm not able to confirm wholesale terms here, so I've passed your question to our team, who will follow up with you.",
+        "sources": [],
+        "missing_information": "No knowledge base entry covers wholesale or sales to gift shops, so I can't say whether Tidewick offers wholesale or on what terms.",
+        "note_to_teammate": "Customer asks whether Tidewick sells wholesale to small gift shops. No orders on this email and the knowledge base is empty, so nothing in the context answers it. Please confirm wholesale availability and terms and reply to the customer."
+      },
+      "mistakes": []
+    },
+    {
+      "ticket_id": "T39",
+      "context": {
+        "today": "2026-12-22",
+        "messages": [
+          {
+            "from": "customer",
+            "text": "Hi! So my sister got married in June and one of the bridesmaids wore the most amazing perfume, and it turns out it was yours, Fig Harbor I think, or something with fig. Anyway my birthday is coming up and my husband keeps asking what I want, so I told him about it. He's hopeless with this stuff. Does the biggest bottle come in 30 or 50 ml, and what would it cost him?"
+          }
+        ],
+        "orders": [],
+        "order_numbers_not_on_this_email": [],
+        "knowledge_base": [
+          {
+            "id": "shipping",
+            "title": "Shipping times and costs",
+            "keywords": "shipping delivery long arrive cost free express standard business days",
+            "text": "Standard shipping takes 3 to 5 business days and costs $5. It is free for orders over $50. Express takes 2 business days and costs $14."
+          },
+          {
+            "id": "sizes",
+            "title": "Sizes and prices",
+            "keywords": "size sizes price how much ml bottle travel spray roll-on parfum",
+            "text": "Eau de Parfum 30 ml is $36. Travel Spray 12 ml is $24. Roll-On Perfume Oil 6 ml is $18."
+          },
+          {
+            "id": "discounts",
+            "title": "Discount codes",
+            "keywords": "discount code promo coupon stack combine forgot",
+            "text": "One code per order. Codes cannot be added after an order is placed."
+          }
+        ]
+      },
+      "attempts": 1,
+      "rejected": [],
+      "decision": {
+        "action": "reply",
+        "reply": "Congratulations on the wedding, and what a lovely gift idea! The largest size I can confirm is the Eau de Parfum 30 ml, which is $36. I don't have any 50 ml size listed, so I can't confirm that one. If you tell me the exact name of the scent, I can check what sizes and prices I have for it.",
+        "sources": [
+          "sizes"
+        ],
+        "missing_information": "Confirmation of whether Fig Harbor (or any fig scent) is sold, and whether a 50 ml size exists, since neither appears in the current information.",
+        "note_to_teammate": "Customer wants the largest bottle size and price for a fig-scented perfume (possibly Fig Harbor) as a birthday gift for her husband. I answered with the 30 ml Eau de Parfum at $36 from the sizes entry. The knowledge base doesn't list a 50 ml size or any specific fragrance names, so I did not confirm either."
+      },
+      "mistakes": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "today": "2026-12-22",
+  "entries_shown": 3,
+  "order_details_shown": ["order_id", "items", "status", "ordered_on", "delivered_on", "last_tracking_update", "days_since_tracking_update", "days_since_delivery", "fourteen_days_after_delivery", "thirty_days_after_delivery", "first_order"],
+  "messages_shown": 6,
+  "always_hand_off": ["lawyer", "sue", "chargeback", "allergic", "rash", "hives", "burning", "hospital", "press", "journalist"]
+}

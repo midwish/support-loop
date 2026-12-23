@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% set page = "knowledge" %}
+{% block body %}
+{% if saved %}<p class="saved" role="status">{{ saved }}</p>{% endif %}
+<div class="two">
+  <main>
+    <h2>What the agent can see</h2>
+    {% for entry in entries + [{"id": "", "title": "", "keywords": "", "text": ""}] %}
+    <details {{ "open" if loop.last }}>
+      <summary>{{ entry.title or "Add a new entry" }}</summary>
+      <form method="post">
+        <label>Short id <input name="id" value="{{ entry.id }}" {{ "readonly" if entry.id }} required></label>
+        <label>Title <input name="title" value="{{ entry.title }}" required></label>
+        <label>Search words <input name="keywords" value="{{ entry.keywords }}" required></label>
+        <label>Guidance <textarea name="text" rows="4" required>{{ entry.text }}</textarea></label>
+        <button>Save</button>
+      </form>
+    </details>
+    {% endfor %}
+  </main>
+  <aside>
+    <h2>The full store policy</h2>
+    <p class="note">The agent does not see this. Compare it with the entries to find what is missing.</p>
+    {% for part in policy %}<p><b>{{ part.title }}.</b> {{ part.text }}</p>{% endfor %}
+  </aside>
+</div>
+{% endblock %}
